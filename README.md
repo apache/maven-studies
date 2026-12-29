@@ -19,3 +19,5 @@ git clean -fdx
 ## Publishing Site for a Maven Study
 
 Studies can publish a site to https://maven.apache.org/studies/
+
+See [AGENTS.md](AGENTS.md) for reproducing a study.
